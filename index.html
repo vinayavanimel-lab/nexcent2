@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+        }
+
+
+
+        h3 {
+            font-size: 35px;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .c1 {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+            text-decoration: none;
+            color: black;
+        }
+
+        .c2 {
+            display: flex;
+            gap: 20px;
+        }
+
+        .b1 {
+            border: none;
+            color: green;
+            background-color: white;
+            padding-top: 10px;
+            padding-right: 20px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+
+        }
+
+        .b2 {
+            border: none;
+            border-radius: 5px;
+            background-color: green;
+            color: white;
+            padding-top: 10px;
+            padding-right: 20px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+
+        }
+
+        .hh {
+            margin: 50px;
+            margin-top: 120px;
+        }
+
+        h1 {
+            font-size: 60px;
+        }
+
+        .ho {
+            color: rgb(91, 91, 91);
+        }
+
+        .ht {
+            color: green;
+        }
+
+        .p1 {
+            margin-top: -25px;
+            color: rgb(59, 59, 59);
+        }
+
+        .b3 {
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding-bottom: 15px;
+            padding-top: 15px;
+            padding-left: 35px;
+            padding-right: 35px;
+        }
+
+        .hero {
+            display: flex;
+            background-color: rgb(240, 240, 240);
+        }
+
+        .img1 {
+            padding: 10px;
+        }
+
+        h2 {
+            font-size: 35px;
+            text-align: center;
+            color: rgb(91, 91, 91);
+        }
+
+        .p2 {
+            text-align: center;
+            color: rgb(91, 91, 91);
+            margin-top: -20px;
+        }
+
+        .c4 {
+
+
+            text-align: center;
+
+        }
+
+        h4 {
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .main {
+            display: flex;
+            margin-top: 50px;
+            justify-content: center;
+            gap: 50px;
+            color: rgb(91, 91, 91);
+
+
+        }
+
+        .unseen {
+            font-size: 35px;
+            color: rgb(91, 91, 91);
+            text-align: left;
+        }
+
+        .p4 {
+            color: rgb(91, 91, 91);
+            text-align: left;
+        }
+
+        .img2 {
+            margin-left: 200px;
+            margin-top: 20px;
+        }
+
+        .uu {
+            display: flex;
+        }
+
+        .us {
+
+            margin-top: 100px;
+        }
+
+
+
+        .b4 {
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding-bottom: 15px;
+            padding-top: 15px;
+            padding-left: 35px;
+            padding-right: 35px;
+
+        }
+
+        .p5,
+        .care {
+            text-align: center;
+        }
+
+        .p5 {
+            color: rgb(71, 71, 71);
+            font-size: 18px;
+        }
+
+        .c4 {
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px;
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .img3 {
+            width: 320px;
+            height: 260px;
+            border-radius: 10px;
+        }
+
+        .three {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .p6 {
+            font-size: 20px;
+            font-weight: 800;
+            color: rgb(73, 73, 73);
+            margin-top: 50px;
+        }
+
+        .b5 {
+            background-color: green;
+            color: white;
+            border: none;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-right: 100px;
+            padding-left: 100px;
+            border-radius: 8px;
+
+
+        }
+
+        .rr {
+            text-align: center;
+            box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+            background-color: rgb(249, 249, 249);
+            width: 400px;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+
+        }
+
+        .bb {
+            display: flex;
+            justify-content: center;
+        }
+
+
+        .b7 {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .pp {
+            text-align: center;
+        }
+
+        .p01 {
+            font-size: 30px;
+            font-weight: 700;
+        }
+
+        .p03 {
+            font-size: 22px;
+        }
+        .ft{
+            background-color: rgb(30, 33, 43);
+            color: white;
+            display: flex;
+            gap: 150px;
+            padding-left: 50px;
+            padding: 30px;
+            margin-top: 50px;
+            
+        }
+
+        .nn{
+            margin-left: 70px;
+        }
+
+        .i1{
+            background-color: rgb(117, 117, 117);
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        .icon{
+            display: flex;
+            gap: 10px;
+        }
+
+        .main i{
+           font-size: 30px; 
+        }
+        /* body{
+            background: linear-gradient(to bottom ,red, blue);
+        } */
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div>
+            <h3>Nexcent</h3>
+        </div>
+        <ul class="c1">
+            <li>
+                <a href="">Home</a>
+            </li>
+            <li>
+                <a href="">Service</a>
+            </li>
+            <li>
+                <a href="">Feature</a>
+            </li>
+            <li>
+                <a href="">Product</a>
+            </li>
+            <li>
+                <a href="">Testimonial</a>
+            </li>
+            <li>
+                <a href="">FAQ</a>
+            </li>
+        </ul>
+        <ul class="c2">
+            <li>
+                <button class="b1">Login</button>
+            </li>
+            <li>
+                <button class="b2">Sign up</button>
+            </li>
+
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <div class="hh">
+            <h1>
+                <div class="ho">Lessons and Insights</div>
+
+                <div class="ht">From 8 Years</div>
+            </h1>
+            <p class="p1">Where to grow your bussiness as a photographer: Site or Social media?</p>
+            <button class="b3">Register</button>
+        </div>
+        <img src="nexcentimg.png" alt="" class="img1" width="400px" height="450px">
+    </div>
+
+    <div class="c3">
+        <h2>Manange your entire community <br>in a single system</h2>
+        <p class="p2">who is nexcent suitable for?</p>
+    </div>
+
+    <div class="main">
+        <div class="c4">
+            <i class="bi bi-people-fill"></i>
+            <h4>Membership organisations</h4>
+            <p class="p3">Our membership management <br>software provides full automation <br> membership renewals and
+                payments
+            </p>
+
+        </div>
+
+        <div class="c4">
+            <i class="bi bi-buildings-fill"></i>
+            <h4>National Associations</h4>
+            <p class="p3">Our membership management <br>software provides full automation <br>membership renewals and
+                payments
+            </p>
+
+        </div>
+
+        <div class="c4">
+            <i class="bi bi-hand-thumbs-up-fill"></i>
+            <h4>Club and groups</h4>
+            <p class="p3">Our membership management <br>software provides full automation <br>membership renewals and
+                payments
+            </p>
+
+        </div>
+    </div>
+
+    <div class="uu">
+
+        <img src="2nd image.png" alt="" class="img2" width="400px" height="450px">
+        <div class="us">
+            <h2 class="unseen">The unseen of spending three <br>years at pixelgrade</h2>
+            <p class="p4">Lorem ipsum dolor ficia sint natus fuga atque assumenda <br> earum officia sequi pariatur rem
+                itaque cum cupiditate. <br>Lorem ipsum dolor, sit amet consectetur adipisicing elit<br>asperiores
+                adipisci nam aspernatur incidunt possimus!</p>
+            <button class="b4">Learn more</button>
+        </div>
+    </div>
+
+    <h2 class="care">Caring is the new marketing</h2>
+    <p class="p5">The nexcent blog is the bestbplacein the road about the latest menbership<br> insights, trends and
+        more.See who is joining our community,read about<br> how our community is incresing our membership income and
+        lot more.</p>
+
+    <div class="three">
+        <img class="img3" src="https://i.pinimg.com/736x/c6/b4/34/c6b434d082daf34cbb8deea330c9ddfd.jpg" alt="">
+        <img class="img3" src="https://i.pinimg.com/736x/a9/a3/f6/a9a3f6cf7a08fb817b4e06f3bb8e8d74.jpg" alt="">
+        <img class="img3" src="https://i.pinimg.com/736x/f0/38/fb/f038fbeba0eb02cad461144c33f0ba28.jpg" alt="">
+
+    </div>
+
+    <div class="bb">
+        <div class="rr">
+            <p class="p6">Revamping the membership <br>model with triathlon <br>Australia</p>
+            <button class="b5">Readmore</button>
+        </div>
+    </div>
+
+    <div class="pp">
+        <h1>Pellentosque suscipit <br>fringilla libero eu.</h1>
+        <button class="b7">Geta Demo</button>
+    </div>
+
+    <div class="ft">
+        <div class="nn">
+            <p class="p01">Nexcent</p>
+            <p class="p02">Copyright 2020 Nexcent ltd. <br>All rights reserved</p>
+            <div class="icon">
+            <i class="bi bi-instagram i1" ></i>
+            <i class="bi bi-browser-edge i1"></i>
+            <i class="bi bi-twitter i1"></i>
+            <i class="bi bi-youtube i1"></i>
+            </div>
+        </div>
+
+        <div>
+            <p class="p03">Company</p>
+            <p>About us</p>
+            <p>Blog</p>
+            <p>Contact us</p>
+            <p>Pricing</p>
+            <p>Testimonial</p>
+        </div>
+
+        <div>
+            <p class="p03">Support</p>
+            <p>Help center</p>
+            <p>Terms of service</p>
+            <p>Legal</p>
+            <p>Privacy policy</p>
+            <p>Status</p>
+        </div>
+
+        <div>
+            <p class="p03">Stay up to date</p>
+        </div>
+    </div>
+</body>
+
+</html>
